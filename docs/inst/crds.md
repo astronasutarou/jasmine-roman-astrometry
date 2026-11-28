@@ -20,11 +20,19 @@ CRDS context は pipeline mapping (PMAP) ファイルで表され, 各参照フ�
 
 ## 現行の較正状況
 
+2026-11-29 時点で CRDS が `latest` と表示する context は, 2026-11-27 に delivery され, 2026-11-28 に activation された [`roman_0093.pmap`](https://roman-crds.stsci.edu/browse/roman_0093.pmap) である. change level は `SEVERE` である. この context の [flat mapping](https://roman-crds.stsci.edu/browse/roman_wfi_flat_0019.rmap) は detector, optical element, exposure start time に基づいて参照ファイルを選択する.
+
+CRDS の delivery note によれば, 直前の delivery は WFI detectors の半数について, RCS LED band 1 のデータを dark element で規格化し F062 の応答を近似した flat を追加した. pixel 間変動には CAR 94 PID 1027, 低空間周波数の変動には CAR 140 を用い, CAR 141 に基づく測光規格化と GSFC v3 ice model による補正を適用している. 観測時刻に近い CAR 94 pass から約 3.5–4.5 日の範囲に合わせて flat を選択し, 週単位の氷に伴う応答変動を捉えることを意図している. delivery note は測光精度の改善量を示していない.
+
+`latest` は CRDS server 上の状態であり, 既存データ製品がこの context で処理されたことや, pipeline release に対応する検証済み context が変更されたことを意味しない. 製品の metadata と log で実際の context と参照ファイルを確認する. 以下は比較のために残した `roman_0078.pmap` 時点の記述であり, 0093 の全参照ファイルを列挙するものではない.
+
+### 2026-11-15 時点の較正状況
+
 2026-11-15 時点の `latest` context は, 2026-11-12 に delivery および activation された `roman_0078.pmap` である. この context は, `roman_0077.pmap` までの imaging, detector, spectral calibration files, Boresight Alignment Matrix (BAM), detector distortion, pixel area map を引き継ぎ, WFI empirical point-spread function (ePSF) の mapping を更新している.
 
 ### Imaging および detector calibration
 
-現行 context が引き継ぐ主な参照ファイルは次のとおりである.
+当時の context が引き継ぐ主な参照ファイルは次のとおりである.
 
 | 種別 | ファイル数・適用範囲 | 公式に示された由来 |
 |---|---|---|
@@ -63,11 +71,11 @@ CRDS の delivery note によれば, 従来の mapping には開発用に simula
 
 各 RMAP は `GRISM` と `PRISM` を分け, `2020-01-01 00:00:00` を `USEAFTER` として対応するファイルを選択する. change level は `SEVERE` である.
 
-`relflux` と `sflat` は in-flight commissioning data による更新が予定されている. したがって, 現在の処理は波長依存の相対感度や画素ごとの小スケール分光 flat を実測値で補正したものではない. 分光データの定量解析では, dummy file の制約を明示する必要がある. `optmodel`, `absflux`, `specpsf` も ground model に基づく初期値であり, commissioning 後に更新される可能性がある.
+`relflux` と `sflat` は in-flight commissioning data による更新が予定されている. したがって, この時点の処理は波長依存の相対感度や画素ごとの小スケール分光 flat を実測値で補正したものではない. 分光データの定量解析では, dummy file の制約を明示する必要がある. `optmodel`, `absflux`, `specpsf` も ground model に基づく初期値であり, commissioning 後に更新される可能性がある.
 
 ### Boresight alignment
 
-現行 context の `roman_wfi_bam_0008.rmap` は, `2026-10-13 02:22:00` 以降の exposure に `roman_wfi_bam_0007.asdf` を選択する. この BAM は, CAR-86.17 の軌道上観測に基づいて 2026-10-13 に生成された新しい SIAF から導出された. RMAP の change level は `SEVERE` である.
+当時の context の `roman_wfi_bam_0008.rmap` は, `2026-10-13 02:22:00` 以降の exposure に `roman_wfi_bam_0007.asdf` を選択する. この BAM は, CAR-86.17 の軌道上観測に基づいて 2026-10-13 に生成された新しい SIAF から導出された. RMAP の change level は `SEVERE` である.
 
 `2026-10-09 03:37:00` から `2026-10-13 02:22:00` より前の exposure には `roman_wfi_bam_0006.asdf` が選択される. この BAM は, CAR-50 PFAC の反復後に実施された CAR-86.15 の軌道上観測に基づく SIAF `PRDOPSRSOC-013` から導出された. `2026-10-04 01:28:00` から `2026-10-09 03:37:00` より前の exposure には, 最初の PFAC 後の commissioning で得た軌道上 quaternion 値を反映した `roman_wfi_bam_0005.asdf` が選択される. さらに, `2026-09-01 00:00:00` から `2026-10-04 01:28:00` より前の exposure には, 2026-09-18 から 2026-09-20 の CAR-86.4 および CAR-86.7 恒星観測から導出された `roman_wfi_bam_0004.asdf` が選択される.
 
@@ -88,7 +96,7 @@ export CRDS_PATH=$HOME/data/crds_cache/
 export CRDS_CONTEXT=roman_0078.pmap
 ```
 
-`latest` context は更新され得る. 既存結果を再現する場合は, 処理時点の具体的な PMAP 名を指定し, pipeline release に対応する検証済み context も確認する. 公式 `romancal` release table では, 2026-11-10 公開の release 1.2.0 (27Q1_B24) と 2026-10-19 公開の release 1.0.3 (26Q3_B22.6) に `roman_0077.pmap` が対応付けられている. 2026-11-15 時点では, server 上の `latest` である `roman_0078.pmap` は同表の operational build に対応付けられていない. release と対応 context の組は, CRDS server 上の `latest` context と必ずしも同一ではない. `1.0.3` は Build 22 系の patch release であり, Build 23 の `1.1.0` や Build 24 の `1.2.0` より新しい運用系列を意味しない.
+`latest` context は更新され得る. 既存結果を再現する場合は, 処理時点の具体的な PMAP 名を指定し, pipeline release に対応する検証済み context も確認する. 公式 `romancal` release table では, 2026-11-10 公開の release 1.2.0 (27Q1_B24) と 2026-10-19 公開の release 1.0.3 (26Q3_B22.6) に `roman_0077.pmap` が対応付けられている. 2026-11-15 時点で server 上の `latest` であった `roman_0078.pmap` は同表の operational build に対応付けられていない. release と対応 context の組は, CRDS server 上の `latest` context と必ずしも同一ではない. `1.0.3` は Build 22 系の patch release であり, Build 23 の `1.1.0` や Build 24 の `1.2.0` より新しい運用系列を意味しない.
 
 ### WFI18 first-read transient の変更
 
