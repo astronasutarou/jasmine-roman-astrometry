@@ -9,7 +9,7 @@ tags: [Roman, WFI, CRDS, calibration, reference file, spectroscopy, BAM, distort
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [CRDS for Reference Files](https://roman-docs.stsci.edu/data-handbook-home/accessing-wfi-data/crds-for-reference-files) (STScI, Publication: 2024-01-05, Latest Update: 2024-12-20)
-- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, Delivery: 2026-11-27, 2026-11-28 閲覧)
+- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, Delivery: 2026-11-27, 2026-11-29 閲覧)
 - [Browse roman_0093.pmap](https://roman-crds.stsci.edu/browse/roman_0093.pmap) (STScI, Delivery: 2026-11-27, Activation: 2026-11-28)
 - [Historical References: roman_0093.pmap](https://roman-crds.stsci.edu/context_table/roman_0093.pmap) (STScI, 2026-11-28 閲覧)
 
