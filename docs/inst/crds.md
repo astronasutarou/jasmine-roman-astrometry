@@ -104,7 +104,7 @@ export CRDS_SERVER_URL=https://roman-crds.stsci.edu
 export CRDS_PATH=$HOME/data/crds_cache/
 ```
 
-特定の context で再処理する場合は `CRDS_CONTEXT` を明示する.
+特定の context で再処理する場合は `CRDS_CONTEXT` を明示する. 次は `roman_0078.pmap` で処理された結果を再現する場合の例であり, 現行の `latest` context を推奨するものではない.
 
 ```bash
 export CRDS_CONTEXT=roman_0078.pmap
