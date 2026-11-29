@@ -52,7 +52,6 @@ CRDS は 2026-11-27 に `roman_0084.pmap` から `roman_0093.pmap` までの con
 
 delivery note によれば, flat は最も近い CAR-94 pass から観測までの時間差がおよそ 3.5-4.5 日以内となるよう選択され, 週単位の氷に伴う応答変動を捉える. 2026-11-28 の確認時点では, CRDS は 0084-0093 を `archived`, 0078 を `latest` と表示している. 新しい delivery が標準処理に使用されているとは限らないため, 解析では実際に使用された context と flat file を確認する. delivery note は測光精度の改善量を定量化していない.
 
-
 ### Detector 別 ePSF mapping
 
 `roman_0078.pmap` の `roman_wfi_epsf_0005.rmap` は, WFI の 18 detectors と 8 imaging filters の組ごとに detector 別 ePSF reference file を選択する. RMAP の change level は `SEVERE` であり, 2026-11-12 に delivery および activation された.
