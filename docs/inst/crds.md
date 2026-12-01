@@ -9,7 +9,8 @@ tags: [Roman, WFI, CRDS, calibration, reference file, spectroscopy, BAM, distort
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [CRDS for Reference Files](https://roman-docs.stsci.edu/data-handbook-home/accessing-wfi-data/crds-for-reference-files) (STScI, Publication: 2024-01-05, Latest Update: 2024-12-20)
-- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, Delivery: 2026-11-27, 2026-11-29 閲覧)
+- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, Delivery: 2026-11-30, 2026-12-01 閲覧)
+- [Historical References: roman_0102.pmap](https://roman-crds.stsci.edu/context_table/roman_0102.pmap) (STScI, 2026-12-01 閲覧)
 - [Browse roman_0093.pmap](https://roman-crds.stsci.edu/browse/roman_0093.pmap) (STScI, Delivery: 2026-11-27, Activation: 2026-11-28)
 - [Historical References: roman_0093.pmap](https://roman-crds.stsci.edu/context_table/roman_0093.pmap) (STScI, 2026-11-28 閲覧)
 
@@ -23,9 +24,17 @@ CRDS context は pipeline mapping (PMAP) ファイルで表され, 各参照フ�
 
 ## 現行の較正状況
 
-2026-11-29 時点の `latest` context は, 2026-11-27 に delivery され, 2026-11-28 に activation された `roman_0093.pmap` である. change level は `SEVERE` である. `latest` は CRDS server 上の状態であり, 既存製品の処理や pipeline release に対応する検証済み context を意味しない. 実際に使用された context と参照ファイルは製品の metadata と log で確認する.
+2026-12-01 の確認時点で, CRDS の context 一覧は 2026-11-30 に delivery された `roman_0102.pmap` を `latest` と表示している. 2026-11-29 時点で `latest` であった `roman_0093.pmap` は `archived` と表示されている. `latest` は CRDS server 上の状態であり, 既存製品の処理や pipeline release に対応する検証済み context を意味しない. 実際に使用された context と参照ファイルは製品の metadata と log で確認する.
 
 2026-11-27 時点で `latest` であった `roman_0078.pmap` は, `roman_0077.pmap` までの imaging, detector, spectral calibration files, Boresight Alignment Matrix (BAM), detector distortion, pixel area map を引き継ぎ, WFI empirical point-spread function (ePSF) の mapping を更新している.
+
+### 2026-11-30 に delivery された context
+
+CRDS の delivery note によれば, `roman_0102.pmap` は `2026-09-01` を `USEAFTER` とする古い地上試験由来の saturation, linearity, inverse linearity の参照ファイルの一部を RMAP から除去した. これらの種別には, `2023-08-01` に遡る `USEAFTER` を持つ新しいファイルが既に delivery されている. この日付は選択条件であり, 観測日や作成日を意味しない.
+
+`roman_0096.pmap` から `roman_0099.pmap` は, 軌道上 commissioning data に由来する BAM を再作成し, `set_telescope_pointing` 用の V2 ref, V3 ref, V3 ideal y angle の metadata を追加した. `roman_0100.pmap` の ExposurePipeline parameter file は `source_catalog.match_jitter=False` を設定し, CRDS ePSF に jitter の畳み込み・逆畳み込みを行わない. delivery note は, 軌道上 ePSF が利用可能になる前に STPSF model に基づく ePSF を使う場合を想定している. `roman_0101.pmap` は skycells reference file に parity に関する `vparity` metadata を追加し, Build 24 の `romancal` の変更と対応する.
+
+2026-12-01 の確認時点では `roman_0096.pmap` から `roman_0101.pmap` は `archived` と表示されている. `roman_0102.pmap` の [context table](https://roman-crds.stsci.edu/context_table/roman_0102.pmap) には, 更新された BAM, ExposurePipeline parameter, skycells, saturation, linearity, inverse linearity の RMAP が含まれる. 実際の製品に適用された context, 参照ファイルと parameter は metadata と log で確認する. delivery note は測光・位置精度への影響を定量化していない. 出典: [CRDS context 一覧](https://roman-crds.stsci.edu/display_all_contexts/) (Delivery: 2026-11-30).
 
 ### 2026-11-25 に delivery された context
 
