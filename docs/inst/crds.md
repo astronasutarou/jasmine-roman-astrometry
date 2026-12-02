@@ -9,7 +9,8 @@ tags: [Roman, WFI, CRDS, calibration, reference file, spectroscopy, BAM, distort
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [CRDS for Reference Files](https://roman-docs.stsci.edu/data-handbook-home/accessing-wfi-data/crds-for-reference-files) (STScI, Publication: 2024-01-05, Latest Update: 2024-12-20)
-- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, Delivery: 2026-11-30, 2026-12-01 閲覧)
+- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, Delivery: 2026-12-01, 2026-12-03 閲覧)
+- [Exposure Pipeline](https://roman-docs.stsci.edu/data-handbook/roman-wfi-data-pipelines/exposure-pipeline) (STScI, 2026-12-03 閲覧)
 - [Historical References: roman_0102.pmap](https://roman-crds.stsci.edu/context_table/roman_0102.pmap) (STScI, 2026-12-01 閲覧)
 - [Browse roman_0093.pmap](https://roman-crds.stsci.edu/browse/roman_0093.pmap) (STScI, Delivery: 2026-11-27, Activation: 2026-11-28)
 - [Historical References: roman_0093.pmap](https://roman-crds.stsci.edu/context_table/roman_0093.pmap) (STScI, 2026-11-28 閲覧)
@@ -24,9 +25,15 @@ CRDS context は pipeline mapping (PMAP) ファイルで表され, 各参照フ�
 
 ## 現行の較正状況
 
-2026-12-01 の確認時点で, CRDS の context 一覧は 2026-11-30 に delivery された `roman_0102.pmap` を `latest` と表示している. 2026-11-29 時点で `latest` であった `roman_0093.pmap` は `archived` と表示されている. `latest` は CRDS server 上の状態であり, 既存製品の処理や pipeline release に対応する検証済み context を意味しない. 実際に使用された context と参照ファイルは製品の metadata と log で確認する.
+2026-12-03 の確認時点で, CRDS の context 一覧は 2026-12-01 に delivery された `roman_0104.pmap` を `latest` と表示している. 2026-12-01 時点で `latest` であった `roman_0102.pmap` は `archived` と表示されている. `latest` は CRDS server 上の状態であり, 既存製品の処理や pipeline release に対応する検証済み context を意味しない. 実際に使用された context と参照ファイルは製品の metadata と log で確認する.
 
 2026-11-27 時点で `latest` であった `roman_0078.pmap` は, `roman_0077.pmap` までの imaging, detector, spectral calibration files, Boresight Alignment Matrix (BAM), detector distortion, pixel area map を引き継ぎ, WFI empirical point-spread function (ePSF) の mapping を更新している.
+
+### 2026-12-01 に delivery された基準画素補正 parameter
+
+CRDS の delivery note によれば, `roman_0103.pmap` は WFI の `pars-refpixstep` RMAP を初期化し, 続く parameter file の delivery に備えた. `roman_0104.pmap` は新しい基準画素補正 step の parameter file を delivery し, 重み付け mode の既定値を元に戻した. delivery note は dynamic weight mode が試験中であり, commissioning data 全体に基づく sigma threshold はまだ決定されていないと説明している.
+
+基準画素補正は露光データの読み出し電子ノイズを推定・除去する exposure pipeline の処理である. この delivery note はノイズや測光・位置精度への影響を定量化していない. `latest` の表示は既存製品にこの設定が適用されたことを意味しないため, 処理に使用した context と parameter を確認する. 出典: [CRDS context 一覧](https://roman-crds.stsci.edu/display_all_contexts/) (Delivery: 2026-12-01), [Exposure Pipeline](https://roman-docs.stsci.edu/data-handbook/roman-wfi-data-pipelines/exposure-pipeline).
 
 ### 2026-11-30 に delivery された context
 
