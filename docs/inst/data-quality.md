@@ -8,6 +8,9 @@ tags: [Roman, WFI, data quality, DQ, romancal, CRDS, calibration]
 
 このページの内容は主に以下のソースを引用・参考にしている:
 
+- [Roman News Hub](https://roman-docs.stsci.edu/roman-news-hub) (STScI, 2026-12-08 更新)
+- [Roman Commissioning Datasets](https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets) (STScI, Publication: 2026-12-08)
+- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-08 閲覧)
 - [Data Quality Information](https://roman-docs.stsci.edu/data-handbook/wfi-data-levels-and-products/data-quality-information) (STScI, Publication: 2026-07-16)
 - [Roman data quality flag definitions](https://github.com/spacetelescope/roman_datamodels/blob/main/src/roman_datamodels/dqflags.py) (`roman_datamodels`, STScI)
 - [RAD 1.2.0 release](https://github.com/spacetelescope/rad/releases/tag/1.2.0) (STScI, 2026-10-15)
@@ -85,6 +88,20 @@ saturated_mask = (dq & dqflags.pixel["SATURATED"]) != 0
 ```
 
 フラグの名称と値はソフトウェア開発に伴い変化し得るため, 整数値を解析コードへ直接埋め込まず, 使用中の `roman_datamodels` が提供する定義を参照する. 結果の再現性のため, データ製品の pipeline/CRDS context とローカル環境のパッケージバージョンを記録することが望ましい.
+
+## commissioning データの既知の制限
+
+2026 年 12 月 8 日に Roman データは MAST で公開された. 同日時点の STScI の説明では, commissioning データは軌道上データを反映した参照ファイルと `romancal` 1.2.0 で再処理され, MAST の製品生成には CRDS context `roman_0104.pmap` が使用されている. 個々の製品の処理履歴はメタデータで確認する.
+
+commissioning 中は姿勢安定度, 焦点, 較正状態などが変化しており, データ品質が時間とともに一様に改善するわけではない. 公開された curated datasets はデータ形式の習得や解析ワークフローの試験に利用できるが, Roman の完全な科学性能を表すものではない. curated collection 以外の観測は装置設定やデータ特性が大きく異なる可能性があり, STScI は利用を推奨していない. 各データセットの観測条件と注意事項を公式文書で確認する.
+
+2026 年 12 月 8 日時点で報告された L2 製品と関連 catalog の制限には次がある:
+
+- commissioning 中の姿勢変動により天体像が画素間を移動し, `ramp_fit` で jump と誤判定される場合がある. L2 の `data` と `dumo` 配列の和を使う方法が一つの回避策として示されている. 適用にあたっては公式の Exposure Pipeline の説明を参照する.
+- 現在の画素単位 DQ フラグは影響を受けた画素の状態を常に十分に記述するわけではない. `DO_NOT_USE` は回復不能と判断された挙動を示すが, フラグだけで全ての影響を評価できるとは限らない.
+- L2 から生成される L4 catalog の PSF photometry に用いる ePSF には jitter が適用されていない. 現在 CRDS で利用可能な ePSF は STPSF によるシミュレーションに基づき, 軌道上 ePSF が利用可能になるまで jitter 畳み込みは意図的に無効化されている. 軌道上データに基づく ePSF は作成・導入中である.
+
+これらの制限と対策は commissioning データの解析に伴い更新される. 最新の既知の問題と各製品の処理条件を確認する.
 
 ## 注意事項
 
