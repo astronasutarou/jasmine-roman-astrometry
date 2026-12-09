@@ -9,10 +9,6 @@ tags: [simulation, imaging, Roman, WFI, I-Sim, GalSim]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [Roman I-Sim - The Roman Image Simulator](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-i-sim-the-roman-image-simulator)
-- [Overview of Roman I-Sim](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-i-sim-the-roman-image-simulator/overview-of-roman-i-sim)
-- [Roman I-Sim Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-i-sim-the-roman-image-simulator/roman-i-sim-tutorials)
-- [Caveats of using Roman I-Sim](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-i-sim-the-roman-image-simulator/caveats-of-using-roman-i-sim)
-- [romanisim v0.16.0 release](https://github.com/spacetelescope/romanisim/releases/tag/v0.16.0) (2026年11月4日)
 
 
 ## 概要
@@ -468,3 +464,10 @@ ris.simulate_image_file(args, metadata, catalog, rng, persist)
 - **大規模カタログ**: 数百万ソースの ASCII カタログは読み込みが非常に遅い
 - **推奨フォーマット**: FITS バイナリテーブル使用を強く推奨
 - **L1/L2 同時出力**: 同一実行では不可, 別々に実行が必要
+
+## 参考文献
+
+- [Overview of Roman I-Sim](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-i-sim-the-roman-image-simulator/overview-of-roman-i-sim)
+- [Roman I-Sim Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-i-sim-the-roman-image-simulator/roman-i-sim-tutorials)
+- [Caveats of using Roman I-Sim](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-i-sim-the-roman-image-simulator/caveats-of-using-roman-i-sim)
+- [romanisim v0.16.0 release](https://github.com/spacetelescope/romanisim/releases/tag/v0.16.0) (2026年11月4日)

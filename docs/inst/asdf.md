@@ -9,12 +9,6 @@ tags: [Roman, WFI, ASDF, datamodels, format]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [Introduction to ASDF](https://roman-docs.stsci.edu/data-handbook-home/wfi-data-format/introduction-to-asdf)
-- [ASDF standard](https://www.asdf-format.org/projects/asdf/en/latest/)
-- [ASDF Python API](https://www.asdf-format.org/projects/asdf/en/latest/asdf/overview.html)
-- [ASDF: A new data format for astronomy](https://www.sciencedirect.com/science/article/pii/S2213133715000645)
-- [Roman datamodels](https://roman-datamodels.readthedocs.io/en/latest/)
-- [roman_datamodels 1.2.0 release](https://github.com/spacetelescope/roman_datamodels/releases/tag/1.2.0) (STScI, 2026-10-15)
-- [RAD 1.2.0 release](https://github.com/spacetelescope/rad/releases/tag/1.2.0) (STScI, 2026-10-15)
 
 
 Advanced Scientific Data Format (ASDF) は, Nancy Grace Roman Space Telescope の主要なデータフォーマットとして採用された次世代の天文データ形式である. ASDF は FITS の後継として設計され, 階層構造のメタデータ, 効率的なバイナリデータ圧縮, スキーマ検証などの先進的な機能を提供する.
@@ -288,3 +282,12 @@ result_model.save('stips_simulation.asdf')
    with asdf.open('file.asdf') as af:
        print(f"File ASDF version: {af.version}")
    ```
+
+## 参考文献
+
+- [ASDF standard](https://www.asdf-format.org/projects/asdf/en/latest/)
+- [ASDF Python API](https://www.asdf-format.org/projects/asdf/en/latest/asdf/overview.html)
+- [ASDF: A new data format for astronomy](https://www.sciencedirect.com/science/article/pii/S2213133715000645)
+- [Roman datamodels](https://roman-datamodels.readthedocs.io/en/latest/)
+- [roman_datamodels 1.2.0 release](https://github.com/spacetelescope/roman_datamodels/releases/tag/1.2.0) (STScI, 2026-10-15)
+- [RAD 1.2.0 release](https://github.com/spacetelescope/rad/releases/tag/1.2.0) (STScI, 2026-10-15)

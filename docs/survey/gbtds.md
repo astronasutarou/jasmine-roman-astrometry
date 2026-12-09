@@ -9,7 +9,6 @@ tags: [Roman, GBTDS, Galactic Bulge, microlensing, exoplanets, asteroseismology]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [Galactic Bulge Time-Domain Survey - STScI](https://roman-docs.stsci.edu/roman-community-defined-surveys/galactic-bulge-time-domain-survey)
-- [Core Community Surveys: Overview and Definition - NASA GSFC](https://roman.gsfc.nasa.gov/science/core_community_survey_definition.html)
 
 Roman の Galactic Bulge Time-Domain Survey (GBTDS) は, 銀河系バルジ 1.7 平方度の領域を対象とした高ケイデンス・高精度の時系列撮像サーベイである. ローンチ後の 5 年間のプライマリミッション全体にわたってバルジを継続的にモニタリングし, 重力マイクロレンズによる系外惑星検出と, 多様な時間変動天体の研究を行う.
 
@@ -211,3 +210,7 @@ GBTDS の実装は, Roman の軌道上性能が特性解明され, 初期デー�
 - [Galactic Bulge Time-Domain Survey - STScI](https://roman-docs.stsci.edu/roman-community-defined-surveys/galactic-bulge-time-domain-survey) - GBTDS の詳細な技術実装と科学動機
 - [Core Community Surveys: Overview and Definition - NASA GSFC](https://roman.gsfc.nasa.gov/science/core_community_survey_definition.html) - CCS の全体像と ROTAC の勧告
 - [Roman Observations Time Allocation Committee: Final Report and Recommendations](https://arxiv.org/abs/2505.10574) - ROTAC (2025) 最終報告書
+
+## 参考文献
+
+- [Core Community Surveys: Overview and Definition - NASA GSFC](https://roman.gsfc.nasa.gov/science/core_community_survey_definition.html)

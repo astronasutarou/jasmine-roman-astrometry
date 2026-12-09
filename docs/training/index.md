@@ -9,7 +9,6 @@ tags: [Roman, training, tutorial, presentation]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [Roman Training Series](https://outerspace.stsci.edu/spaces/RTS/overview)
-- [Webinar 1: Core Comunity Surveys and Related Tools](https://outerspace.stsci.edu/spaces/RTS/pages/356647063/Webinar+1+Core+Community+Surveys+and+Related+Tools)
 
 
 ## Overview
@@ -112,3 +111,7 @@ jupyter notebook footprint_visualization.ipynb
 ### セッション概要
 
 このセッションでは, Roman のシミュレーションツールと既存のシミュレーションデータセットの包括的な紹介を提供する. Roman シミュレーションの独自性, 利用可能な様々なツール, そして Roman I-Sim の実践的なチュートリアルを通じて理解を深める.
+
+## 参考文献
+
+- [Webinar 1: Core Community Surveys and Related Tools](https://outerspace.stsci.edu/spaces/RTS/pages/356647063/Webinar+1+Core+Community+Surveys+and+Related+Tools)

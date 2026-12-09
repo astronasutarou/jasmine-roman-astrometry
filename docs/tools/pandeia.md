@@ -9,10 +9,6 @@ tags: [simulation, ETC, exposure time, Roman, WFI, Pandeia]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [Roman WFI Exposure Time Calculator](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator)
-- [Pandeia for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman)
-- [Overview of Pandeia](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman/overview-of-pandeia)
-- [Pandeia Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman/pandeia-tutorials)
-- [Caveats of using Pandeia for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman/caveats-of-using-pandeia-for-roman)
 
 ## 概要
 
@@ -276,3 +272,10 @@ Roman モジュールは活発に開発中で, 以下の改善が予定されて
 - 検出器特性のより正確なモデル化
 - 背景モデルの精度向上
 - 打ち上げ後の実測データによる較正
+
+## 参考文献
+
+- [Pandeia for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman)
+- [Overview of Pandeia](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman/overview-of-pandeia)
+- [Pandeia Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman/pandeia-tutorials)
+- [Caveats of using Pandeia for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/roman-wfi-exposure-time-calculator/pandeia-for-roman/caveats-of-using-pandeia-for-roman)

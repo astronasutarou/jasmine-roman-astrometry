@@ -9,9 +9,6 @@ tags: [simulation, imaging, Roman, WFI, STIPS]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [STIPS - Space Telescope Imaging Product Simulator](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stips-space-telescope-imaging-product-simulator)
-- [Overview of STIPS](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stips-space-telescope-imaging-product-simulator/overview-of-stips)
-- [STIPS Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stips-space-telescope-imaging-product-simulator/stips-tutorials)
-- [Caveats of using STIPS for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stips-space-telescope-imaging-product-simulator/caveats-of-using-stips-for-roman)
 
 ## 概要
 
@@ -355,3 +352,9 @@ STIPS の PSF モデル半径は標準で 22 WFI ピクセルに制限されて�
 STIPS を使用した研究では以下の論文の引用すること.
 
 - STIPS Development Team et al 2024, "[STIPS: The Nancy Grace Roman Space Telescope Imaging Product Simulator](https://ui.adsabs.harvard.edu/abs/2024arXiv241111978S/abstract)", PASP 136 124502
+
+## 参考文献
+
+- [Overview of STIPS](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stips-space-telescope-imaging-product-simulator/overview-of-stips)
+- [STIPS Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stips-space-telescope-imaging-product-simulator/stips-tutorials)
+- [Caveats of using STIPS for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stips-space-telescope-imaging-product-simulator/caveats-of-using-stips-for-roman)

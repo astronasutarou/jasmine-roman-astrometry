@@ -9,11 +9,6 @@ tags: [simulation, psf, point-spread function, Roman, WFI]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [STPSF for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stpsf-for-roman)
-- [Overview of STPSF](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stpsf-for-roman/overview-of-stpsf)
-- [STPSF Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stpsf-for-roman/stpsf-tutorials)
-- [Caveats of using STPSF for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stpsf-for-roman/caveats-of-using-stpsf-for-roman)
-- [STPSF on readthedocs](https://stpsf.readthedocs.io/en/latest/index.html)
-- [STPSF v2.3.1 release](https://github.com/spacetelescope/stpsf/releases/tag/2.3.1) (2026年11月11日)
 
 
 ## 概要
@@ -197,3 +192,11 @@ Roman Coronagraph は STPSF のモデル対象外である. 旧試作モデル�
 - **Roman Help Desk**: [stsci.service-now.com/roman](https://stsci.service-now.com/roman)
 - **GitHub Issues**: [github.com/spacetelescope/stpsf](https://github.com/spacetelescope/stpsf)
 - **ReadTheDocs API**: [stpsf.readthedocs.io](https://stpsf.readthedocs.io/en/latest/api_reference.html)
+
+## 参考文献
+
+- [Overview of STPSF](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stpsf-for-roman/overview-of-stpsf)
+- [STPSF Tutorials](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stpsf-for-roman/stpsf-tutorials)
+- [Caveats of using STPSF for Roman](https://roman-docs.stsci.edu/simulation-tools-handbook-home/stpsf-for-roman/caveats-of-using-stpsf-for-roman)
+- [STPSF on readthedocs](https://stpsf.readthedocs.io/en/latest/index.html)
+- [STPSF v2.3.1 release](https://github.com/spacetelescope/stpsf/releases/tag/2.3.1) (2026年11月11日)
