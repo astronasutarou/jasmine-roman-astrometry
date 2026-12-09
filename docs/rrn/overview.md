@@ -9,7 +9,6 @@ tags: [Roman Research Nexus, RRN]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [Roman Research Nexus - STScI](https://roman-docs.stsci.edu/data-handbook/roman-research-nexus)
-- [Roman Notebooks 2026.2.3 release notes (2026-10-23)](https://github.com/spacetelescope/roman_notebooks/releases/tag/2026.2.3)
 
 Roman Research Nexus (RRN) は, Space Telescope Science Institute (STScI) がミッションパートナーと協力して開発したクラウド型データ解析基盤であり, Roman ミッション運用期と同様のソフトウェアスタック・シミュレーション環境・共有計算資源をコミュニティに提供する. 2025 年 12 月中旬から Early Access フェーズに入り, 模擬データを用いたワークフロー開発と協調作業の準備が行えるようになっている.
 
@@ -80,3 +79,7 @@ Nexus にサインインすると, セッション構成を決める 3 つの選
 - STScI サポートチームはプラットフォーム動作に焦点を当て, ユーザーコードの最適化や科学的解析内容には原則として踏み込まない.
 - Early Access 中も機能改善が継続しており, チーム向け S3 ストレージ, 一括アップロード/ダウンロードツール, バッチ/並列ワークフロー例, 時間変動解析や WFI TVAC データ, 分光関連教材などが開発中である.
 - ユーザーコミュニティからのフィードバックは Nexus 内ドキュメントや Help Desk 経由で収集され, 運用フェーズに向けた優先度付けに活用される.
+
+## 参考文献
+
+- [Roman Notebooks 2026.2.3 release notes (2026-10-23)](https://github.com/spacetelescope/roman_notebooks/releases/tag/2026.2.3)

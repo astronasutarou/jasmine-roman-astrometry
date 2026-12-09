@@ -8,13 +8,7 @@ tags: [Roman, WFI, data quality, DQ, romancal, CRDS, calibration]
 
 このページの内容は主に以下のソースを引用・参考にしている:
 
-- [Roman News Hub](https://roman-docs.stsci.edu/roman-news-hub) (STScI, 2026-12-08 更新)
-- [Roman Commissioning Datasets](https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets) (STScI, Publication: 2026-12-08)
-- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-08 閲覧)
-- [Data Quality Information](https://roman-docs.stsci.edu/data-handbook/wfi-data-levels-and-products/data-quality-information) (STScI, Publication: 2026-07-16)
-- [Roman data quality flag definitions](https://github.com/spacetelescope/roman_datamodels/blob/main/src/roman_datamodels/dqflags.py) (`roman_datamodels`, STScI)
-- [RAD 1.2.0 release](https://github.com/spacetelescope/rad/releases/tag/1.2.0) (STScI, 2026-10-15)
-- [roman_datamodels 1.2.0 release](https://github.com/spacetelescope/roman_datamodels/releases/tag/1.2.0) (STScI, 2026-10-15)
+- [Data Quality Information](https://roman-docs.stsci.edu/data-handbook/wfi-data-levels-and-products/data-quality-information)
 
 ## 概要
 
@@ -108,3 +102,12 @@ commissioning 中は姿勢安定度, 焦点, 較正状態などが変化して�
 - 本ページは WFI imaging の STScI Science Operations Center (SOC) 製品を中心に扱う.
 - WFI spectroscopy および microlensing の高次製品は Science Support Center (SSC) の文書を参照する.
 - commissioning と初期運用では, BPM, DQ 定義, pipeline behavior が更新される可能性がある. 解析時点の RDox, `romancal`, `roman_datamodels`, CRDS context を確認する.
+
+## 参考文献
+
+- [Roman News Hub](https://roman-docs.stsci.edu/roman-news-hub) (STScI, 2026-12-08 更新)
+- [Roman Commissioning Datasets](https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets) (STScI, Publication: 2026-12-08)
+- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-08 閲覧)
+- [Roman data quality flag definitions](https://github.com/spacetelescope/roman_datamodels/blob/main/src/roman_datamodels/dqflags.py) (`roman_datamodels`, STScI)
+- [RAD 1.2.0 release](https://github.com/spacetelescope/rad/releases/tag/1.2.0) (STScI, 2026-10-15)
+- [roman_datamodels 1.2.0 release](https://github.com/spacetelescope/roman_datamodels/releases/tag/1.2.0) (STScI, 2026-10-15)

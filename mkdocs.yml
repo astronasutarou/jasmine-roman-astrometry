@@ -74,8 +74,8 @@ nav:
     - 'Wide Field Instrument (WFI)': inst/wfi.md
     - 'Instrument Aperture': inst/siaf.md
     - 'Data Format': inst/asdf.md
-    - 'Calibration Reference Data (CRDS)': inst/crds.md
-    - 'Data Quality (DQ)': inst/data-quality.md
+    - 'Calibration Reference Data': inst/crds.md
+    - 'Data Quality': inst/data-quality.md
   - 'Surveys':
     - 'GBTDS': survey/gbtds.md
     - 'HLWAS': survey/hlwas.md

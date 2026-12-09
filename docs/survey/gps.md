@@ -9,8 +9,6 @@ tags: [Roman, GPS, Galactic Plane, survey, photometry, spectroscopy]
 このページの内容は主に以下のソースを引用・参考にしている:
 
 - [Galactic Plane Survey - STScI](https://roman-docs.stsci.edu/roman-community-defined-surveys/galactic-plane-survey)
-- [Galactic Plane Survey Definition - NASA GSFC](https://roman.gsfc.nasa.gov/science/galactic_plane_survey_definition.html)
-- [Roman GPS Definition Committee Report](https://asd.gsfc.nasa.gov/roman/comm_forum/forum_21/RGPS_Definition_Committee_Report_01Oct2025.pdf)
 
 Roman の Galactic Plane Survey (GPS) は, 銀河系円盤の広域撮像と選定領域での時系列測光または深撮像・分光観測を提供する General Astrophysics Survey である. このコミュニティ定義サーベイは, Roman の 5 年間のプライマリミッション最初の 2 年間で実施される.
 
@@ -313,3 +311,8 @@ GPS Definition Committee が特定した評価領域 (GPSDC Report Section 5):
 - [Sanderson et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024arXiv240414342S/) - "Recommendations for Early Definition Science with the Nancy Grace Roman Space Telescope"
 - [Roman GPS Definition Committee (2025)](https://arxiv.org/abs/2511.07494) - "Roman Galactic Plane Survey Definition Committee Report"
 - [ROTAC (2025)](https://arxiv.org/abs/2505.10574) - "Roman Observations Time Allocation Committee: Final Report and Recommendations"
+
+## 参考文献
+
+- [Galactic Plane Survey Definition - NASA GSFC](https://roman.gsfc.nasa.gov/science/galactic_plane_survey_definition.html)
+- [Roman GPS Definition Committee Report](https://asd.gsfc.nasa.gov/roman/comm_forum/forum_21/RGPS_Definition_Committee_Report_01Oct2025.pdf)
