@@ -114,4 +114,4 @@ jupyter notebook footprint_visualization.ipynb
 
 ## 参考文献
 
-- [Webinar 1: Core Comunity Surveys and Related Tools](https://outerspace.stsci.edu/spaces/RTS/pages/356647063/Webinar+1+Core+Community+Surveys+and+Related+Tools)
+- [Webinar 1: Core Community Surveys and Related Tools](https://outerspace.stsci.edu/spaces/RTS/pages/356647063/Webinar+1+Core+Community+Surveys+and+Related+Tools)
