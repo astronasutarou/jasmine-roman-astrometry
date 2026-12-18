@@ -95,6 +95,8 @@ commissioning 中は姿勢安定度, 焦点, 較正状態などが変化して�
 - 現在の画素単位 DQ フラグは影響を受けた画素の状態を常に十分に記述するわけではない. `DO_NOT_USE` は回復不能と判断された挙動を示すが, フラグだけで全ての影響を評価できるとは限らない.
 - L2 から生成される L4 catalog の PSF photometry に用いる ePSF には jitter が適用されていない. 現在 CRDS で利用可能な ePSF は STPSF によるシミュレーションに基づき, 軌道上 ePSF が利用可能になるまで jitter 畳み込みは意図的に無効化されている. 軌道上データに基づく ePSF は作成・導入中である.
 
+2026 年 12 月 14 日更新の既知の問題によれば, 大規模で複雑な星雲を含む L2 製品では, `romancal` の天体検出性能が低下し, Gaia 位置 catalog への位置合わせによって WCS が劣化する場合がある. STScI は対策を今後 KnowledgeBase 記事で説明し, 将来の `romancal` release で天体検出 algorithm を更新する予定としている. 位置測定では対象領域の WCS を確認する.
+
 これらの制限と対策は commissioning データの解析に伴い更新される. 最新の既知の問題と各製品の処理条件を確認する.
 
 ## 注意事項
@@ -107,7 +109,7 @@ commissioning 中は姿勢安定度, 焦点, 較正状態などが変化して�
 
 - [Roman News Hub](https://roman-docs.stsci.edu/roman-news-hub) (STScI, 2026-12-08 更新)
 - [Roman Commissioning Datasets](https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets) (STScI, Publication: 2026-12-08)
-- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-08 閲覧)
+- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-14 更新)
 - [Roman data quality flag definitions](https://github.com/spacetelescope/roman_datamodels/blob/main/src/roman_datamodels/dqflags.py) (`roman_datamodels`, STScI)
 - [RAD 1.2.0 release](https://github.com/spacetelescope/rad/releases/tag/1.2.0) (STScI, 2026-10-15)
 - [roman_datamodels 1.2.0 release](https://github.com/spacetelescope/roman_datamodels/releases/tag/1.2.0) (STScI, 2026-10-15)
