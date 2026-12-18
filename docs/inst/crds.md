@@ -18,7 +18,7 @@ CRDS context は pipeline mapping (PMAP) ファイルで表され, 各参照フ�
 
 ## 現行の較正状況
 
-2026-12-08 更新の Roman News Hub によれば, MAST の製品は `romancal` 1.2.0 と `roman_0104.pmap` で生成されている. CRDS context 一覧でも 2026-12-09 の確認時点で `roman_0104.pmap` は `latest` と表示される. これは確認時点の状況であり, 個々の製品に使用された context を保証するものではない. また server の `latest` と pipeline release の検証済み context は同じ意味ではない. 製品の metadata と log で実際の設定を確認する.
+2026-12-08 更新の Roman News Hub によれば, 同日時点で MAST の製品は `romancal` 1.2.0 と `roman_0104.pmap` で生成されている. CRDS context 一覧では 2026-12-19 の確認時点で `roman_0105.pmap` が `latest` と表示される. これは確認時点の状況であり, 個々の製品に使用された context を保証するものではない. また server の `latest` と pipeline release の検証済み context は同じ意味ではない. 製品の metadata と log で実際の設定を確認する.
 
 参照ファイルは commissioning data の解析に伴って改善されている. 2026-11-25 には distortion, dark, gain, read noise, linearity, bad pixel mask, flat などが更新された. 個別の観測に適用される file は detector, 観測時刻, optical element などの条件に依存する.
 
@@ -35,6 +35,8 @@ flat は画素応答を補正し, photom は測光較正に用いられる. CRDS
 distortion 参照ファイルは detector 座標から sky coordinates への WCS model に関係し, pixel area map は歪みのある detector frame の測光に用いられる. Boresight Alignment Matrix (BAM) は望遠鏡の pointing reference と姿勢基準系の alignment を表し, detector distortion とは別の参照ファイルである. 軌道上 commissioning 観測に基づく SIAF の更新を反映したファイルが配信されている. 異なる context の位置測定を比較する際は, 選択された BAM と distortion を確認し, 精度への影響を実データで評価する.
 
 ePSF は PSF fitting に用いられる. CRDS の delivery note は `roman_0083.pmap` で commissioning 観測由来の ePSF を配信したと記す. 配信だけから個々の製品への適用を推定せず, 製品 metadata と公式の更新情報を確認する.
+
+2026-12-18 に配信された `roman_0105.pmap` は WFI の distortion mapping を更新し, `BORESIGHT` と `CGI GEN` aperture 用の参照ファイルを有効にする. CRDS の delivery note によれば, これらは特定 aperture を用いる program の処理上の問題に対処するため手作業で作成され, 特定の keyword のため検証を無効にして作成された. この配信だけから通常の WFI detector 全体の distortion が変更されたことや, 個々の MAST 製品への適用を推定しない.
 
 ### 分光較正
 
@@ -67,7 +69,7 @@ export CRDS_CONTEXT=roman_0104.pmap
 ## 参考文献
 
 - [Roman News Hub](https://roman-docs.stsci.edu/roman-news-hub) (STScI, 2026-12-08 更新)
-- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, 2026-12-09 閲覧)
+- [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, 2026-12-19 閲覧)
 - [Commissioning Data Considerations](https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/commissioning-data-considerations)
 - [Exposure Pipeline](https://roman-docs.stsci.edu/data-handbook/roman-wfi-data-pipelines/exposure-pipeline)
 - [romancal DMS Operational Build Versions](https://github.com/spacetelescope/romancal#dms-operational-build-versions)
