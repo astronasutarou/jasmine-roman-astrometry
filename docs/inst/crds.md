@@ -28,6 +28,10 @@ bad pixel mask は既知の異常画素を記録し, dark, gain, read noise, sat
 
 flat は画素応答を補正し, photom は測光較正に用いられる. CRDS の delivery note によれば, F062 の応答を近似する flat には氷に伴う週単位の応答変動を捉えるため, 観測時刻に近い較正データが用いられる.
 
+2026-12-14 更新の STScI の既知の問題では, `roman_0104.pmap` の flat は P-flat と L-flat の取得時期に対応する氷の影響を受けた filter bandpass ではなく, 内部 flat 用の RCS LED で規格化されている. このため, 同じ天体の測定 flux が時間とともに青側で約 15%, 赤側で約 5% 変動し得る. 対策は調査中であり, STScI は `flat` 参照ファイルの更新を予定している.
+
+同じ文書によれば, `photom` 参照ファイル内の throughput 配列は運用開始時の model に対応し, 軌道上の測光 zero point に合わせた再規格化が未実施である. `stsynphot` などで throughput を使用する際は注意する. STScI は zero point に合わせる方法として synphot tutorial を案内し, `photom` ファイルの更新を予定している. これらは文書更新日時点の制限であり, 個々の製品で使用された参照ファイルと最新の既知の問題を確認する.
+
 基準画素補正は読み出しノイズの推定・除去に用いられる. `roman_0104.pmap` の delivery note は重み付け mode の既定値を戻したと説明しており, dynamic weight mode は試験中である.
 
 ### 位置較正と ePSF
@@ -69,6 +73,7 @@ export CRDS_CONTEXT=roman_0104.pmap
 ## 参考文献
 
 - [Roman News Hub](https://roman-docs.stsci.edu/roman-news-hub) (STScI, 2026-12-08 更新)
+- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-14 更新)
 - [Roman CRDS All Contexts](https://roman-crds.stsci.edu/display_all_contexts/) (STScI, 2026-12-19 閲覧)
 - [Commissioning Data Considerations](https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets/commissioning-data-considerations)
 - [Exposure Pipeline](https://roman-docs.stsci.edu/data-handbook/roman-wfi-data-pipelines/exposure-pipeline)
