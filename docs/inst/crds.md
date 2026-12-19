@@ -30,7 +30,9 @@ flat は画素応答を補正し, photom は測光較正に用いられる. CRDS
 
 2026-12-14 更新の STScI の既知の問題では, `roman_0104.pmap` の flat は P-flat と L-flat の取得時期に対応する氷の影響を受けた filter bandpass ではなく, 内部 flat 用の RCS LED で規格化されている. このため, 同じ天体の測定 flux が時間とともに青側で約 15%, 赤側で約 5% 変動し得る. 対策は調査中であり, STScI は `flat` 参照ファイルの更新を予定している.
 
-同じ文書によれば, `photom` 参照ファイル内の throughput 配列は運用開始時の model に対応し, 軌道上の測光 zero point に合わせた再規格化が未実施である. `stsynphot` などで throughput を使用する際は注意する. STScI は zero point に合わせる方法として synphot tutorial を案内し, `photom` ファイルの更新を予定している. これらは文書更新日時点の制限であり, 個々の製品で使用された参照ファイルと最新の既知の問題を確認する.
+同じ文書によれば, `photom` 参照ファイル内の throughput 配列は運用開始時の model に対応し, 軌道上の測光 zero point に合わせた再規格化が未実施である. `stsynphot` などで throughput を使用する際は注意する. STScI は zero point に合わせる方法として [synphot tutorial](https://github.com/spacetelescope/roman_notebooks/tree/main/notebooks/synphot) を案内し, `photom` ファイルの更新を予定している. これらは文書更新日時点の制限であり, 個々の製品で使用された参照ファイルと最新の既知の問題を確認する.
+
+同文書の更新時点では, prompt 製品は 2026-11-25 の参照ファイル更新前に取得された最新の週次 flat を引き続き使用しており, それ以降の noodle flagging と ice-flat 補正は更新されていない. STScI は 11 月 25 日以降の CRDS ファイルの作成・配信を予定している.
 
 基準画素補正は読み出しノイズの推定・除去に用いられる. `roman_0104.pmap` の delivery note は重み付け mode の既定値を戻したと説明しており, dynamic weight mode は試験中である.
 
