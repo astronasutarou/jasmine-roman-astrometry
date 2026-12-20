@@ -58,18 +58,6 @@ plugins:
 
 nav:
   - 'Top Page': index.md
-  - 'DC2 simulation':
-    - 'Troxel+ (2023) overview': dc2/index.md
-  - 'Simulation Tools':
-    - 'Overview': tools/index.md
-    - 'STPSF': tools/stpsf.md
-    - 'STIPS': tools/stips.md
-    - 'Pandeia': tools/pandeia.md
-    - 'I-Sim': tools/i-sim.md
-  - 'Roman Research Nexus':
-    - 'Overview': rrn/overview.md
-  - 'Training':
-    - 'RTS': training/index.md
   - 'Instruments':
     - 'Wide Field Instrument (WFI)': inst/wfi.md
     - 'Instrument Aperture': inst/siaf.md
@@ -82,8 +70,20 @@ nav:
     - 'GPS': survey/gps.md
   - 'Products':
     - 'GBTDSCC': products/gbtdscc.md
-  - 'Proposal':
+  - 'Proposals':
     - proposal/cycle1.md
     - proposal/cycle2.md
+  - 'Roman Research Nexus':
+    - 'Overview': rrn/overview.md
+  - 'Simulation Tools':
+    - 'Overview': tools/index.md
+    - 'STPSF': tools/stpsf.md
+    - 'STIPS': tools/stips.md
+    - 'Pandeia': tools/pandeia.md
+    - 'I-Sim': tools/i-sim.md
+  - 'DC2 simulation':
+    - 'Troxel+ (2023) overview': dc2/index.md
   - 'Follow-up observation':
     - 'Subaru Telescope': obs/subaru.md
+  - 'Training':
+    - 'RTS': training/index.md
