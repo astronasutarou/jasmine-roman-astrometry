@@ -41,9 +41,8 @@ WFI データを解析する場合は, **研究費の支援期間内に利用可
 
 ### GBTDS の位置天文データ
 
-[科学運用開始後 2 年間の観測計画](https://roman-docs.stsci.edu/roman-community-defined-surveys/roman-observations-in-the-first-two-years-of-science-operations) では, GBTDS は 2027 年春・秋と 2028 年春に高頻度観測, 2028 年秋に低頻度観測を予定している. [GBTDS のパイプライン](https://roman-docs.ipac.caltech.edu/data-handbook/roman-wfi-data-pipelines/galactic-bulge-survey-pipelines) は較正済みの Level 2 画像から各時刻の天体位置を測定するが, カタログに含まれる全天体の年周視差を求めるのはサーベイ終了後である.
-
-例えば年周視差を独自に推定する提案では, 支援期間内に入手できる画像や位置測定値を特定し, 観測時期の分布と各時刻の位置測定誤差から年周視差の精度を見積もる.
+- [GBTDS のパイプライン](https://roman-docs.ipac.caltech.edu/data-handbook/roman-wfi-data-pipelines/galactic-bulge-survey-pipelines) は, 較正済みの Level 2 画像から各観測時刻の天体位置を推定する.
+- [位置天文パラメタ (固有運動・年周視差)](https://roman.ipac.caltech.edu/docs/MSOSForROSES.pdf#page=10) は, 各観測シーズンの終了時またはサーベイ終了時の解析で提供する.
 
 
 ## Proposal Preparation
