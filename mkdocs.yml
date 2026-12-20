@@ -81,7 +81,7 @@ nav:
     - 'HLWAS': survey/hlwas.md
     - 'GPS': survey/gps.md
   - 'Products':
-    - 'GBTDS Commissioning Catalog': products/gbtdscc.md
+    - 'GBTDSCC': products/gbtdscc.md
   - 'Proposal':
     - proposal/cycle1.md
     - proposal/cycle2.md
