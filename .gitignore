@@ -1,3 +1,5 @@
+/.cache/
+/.venv/
 /site
 /tmp
 GEMINI.md
