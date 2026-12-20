@@ -1,0 +1,2 @@
+{% import "partials/languages/en.html" as en %}
+{% macro t(key) %}{{ config.theme.language if key == "language" else en.t(key) or key }}{% endmacro %}
