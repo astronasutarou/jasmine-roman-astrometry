@@ -41,8 +41,7 @@ WFI データを解析する場合は, **研究費の支援期間内に利用可
 
 ### GBTDS の位置天文データ
 
-- [GBTDS のパイプライン](https://roman-docs.ipac.caltech.edu/data-handbook/roman-wfi-data-pipelines/galactic-bulge-survey-pipelines) は, 較正済みの Level 2 画像から各観測時刻の天体位置を推定する.
-- [位置天文パラメタ (固有運動・年周視差)](https://roman.ipac.caltech.edu/docs/MSOSForROSES.pdf#page=10) は, 各観測シーズンの終了時またはサーベイ終了時の解析で提供する.
+[GBTDS のパイプライン](https://roman-docs.ipac.caltech.edu/data-handbook/roman-wfi-data-pipelines/galactic-bulge-survey-pipelines) は, 較正済みの Level 2 画像から各観測時刻の天体位置を推定する. [位置天文パラメタ (固有運動・年周視差)](https://roman.ipac.caltech.edu/docs/MSOSForROSES.pdf#page=10) は, 各観測シーズンの終了時またはサーベイ終了時の解析で提供する.
 
 
 ## Proposal Preparation
