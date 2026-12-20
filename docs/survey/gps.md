@@ -1,7 +1,7 @@
 ---
 title: Roman Galactic Plane Survey
 description: General Astrophysics Survey of the Milky Way disk with Roman Space Telescope
-tags: [Roman, GPS, Galactic Plane, survey, photometry, spectroscopy]
+tags: [GPS]
 ---
 
 # Roman Galactic Plane Survey

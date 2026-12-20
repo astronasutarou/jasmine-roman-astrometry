@@ -1,7 +1,7 @@
 ---
 title: Wide Field Instrument (WFI)
 description: Wide Field Instrument for the Nancy Grace Roman Space Telescope - Imaging Mode
-tags: [WFI, Wide Field Instrument, Roman, imaging, detectors, filters]
+tags: [H4RG-10]
 ---
 
 # Wide Field Instrument (WFI)

@@ -1,7 +1,7 @@
 ---
 title: Galactic Bulge Time-Domain Survey
 description: Core Community Survey for high-cadence time-domain observations of the Galactic bulge with Roman Space Telescope
-tags: [Roman, GBTDS, Galactic Bulge, microlensing, exoplanets, asteroseismology]
+tags: [GBTDS, microlensing, asteroseismology]
 ---
 
 # Galactic Bulge Time-Domain Survey

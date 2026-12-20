@@ -1,7 +1,7 @@
 ---
 title: Data Challenge 2 Simulation (Troxel et al., 2023)
 description: Documentation for the Data Challenge 2 simulation (Troxel et al., 2023)
-tags: [simulation, data challenge, Roman]
+tags: [DC2]
 ---
 
 # Roman DC2 Simulated Image

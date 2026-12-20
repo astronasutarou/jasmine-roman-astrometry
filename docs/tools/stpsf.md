@@ -1,7 +1,7 @@
 ---
 title: An overview of STPSF for Roman
 description: Point spread function simulation tool for the Nancy Grace Roman Space Telescope
-tags: [simulation, psf, point-spread function, Roman, WFI]
+tags: [STPSF, PSF]
 ---
 
 # STPSF for Roman

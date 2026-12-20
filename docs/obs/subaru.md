@@ -1,7 +1,7 @@
 ---
 title: Follow-up observation with Subaru Telescope
 description: Possible follow-up observation with Subaru Telescope
-tags: [Ground-based, follow-up, Subaru Telescope, Subaru]
+tags: [Subaru]
 ---
 
 

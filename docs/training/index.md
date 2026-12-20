@@ -1,7 +1,7 @@
 ---
 title: Roman Training Series
 description: Hands-on training series for the Nancy Grace Roman Space Telescope
-tags: [Roman, training, tutorial, presentation]
+tags: [RTS]
 ---
 
 # Roman Training Series
