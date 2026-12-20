@@ -14,6 +14,8 @@ Roman の Galactic Bulge Time-Domain Survey (GBTDS) は, 銀河系バルジ 1.7 
 
 GBTDS は Roman の Core Community Surveys (CCS) の 1 つであり, 宇宙加速膨張と系外惑星統計というミッションの主要科学要件のうち, とくに銀河バルジ方向の系外惑星母集団の解明に中心的な役割を果たす.
 
+2026 年 9–10 月にこの領域で実施された試験観測の画像と点源カタログについては, [GBTDS Commissioning Catalog](../products/gbtdscc.md) を参照されたい.
+
 
 ## 概要
 
