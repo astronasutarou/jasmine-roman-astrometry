@@ -84,5 +84,6 @@ nav:
     - 'GBTDS Commissioning Catalog': products/gbtdscc.md
   - 'Proposal':
     - proposal/cycle1.md
+    - proposal/cycle2.md
   - 'Follow-up observation':
     - 'Subaru Telescope': obs/subaru.md

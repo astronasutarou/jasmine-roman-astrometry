@@ -1,43 +1,35 @@
 ---
 title: Cycle 1
-Short description: Overview of Nancy Grace Roman Telescope Cycle 1 proposal requirements, available datasets, and RRN computing resources.
+description: Roman Cycle 1 の公募要項, 採択結果, データ解析提案と計算資源の概要
 tags: [Roman, Proposal, Cycle 1]
 ---
-# Call for proposal -- Cycle 1
 
-このページでは Nancy Grace Roman Space Telescope の Cycle 1 Call for Proposals に関する情報をまとめる. 特に新規観測提案ではなく, データ解析のみの提案についてとりあげる.
+# Cycle 1 Call for Proposals {#call-for-proposal-cycle-1}
 
-主な情報源は以下である:
+Nancy Grace Roman Space Telescope の Cycle 1 の公募は終了した. ここではデータ解析提案を中心に, 公募当時の要件をまとめる. 次の公募については [Cycle 2](cycle2.md){#cycle-2} を参照.
 
-- [Cycle 1 Call for Proposals](https://roman-docs.ipac.caltech.edu/roman-proposals-home/cycle-1-call-for-proposals)
-- [Cycle 1 General Investigator Program Call for Proposals (PDF)](https://roman-docs.ipac.caltech.edu/files/208969831/208969832/2/1765405248840/Roman_Cycle1_Call.pdf)
-
-
-## Cycle 2 の公募
-
-Cycle 2 Call for Proposals は 2026 年 11 月 18 日に開始された. WFI データの解析, WFI 科学に直接関連する理論・実験, 公開済みの関連データの解析を対象とする. Cycle 2 では新規 General Astrophysics Survey (GAS) 観測の提案は募集されず, 次の募集は Cycle 3 に予定されている (変更の可能性がある).
-
-提出期限は 2027 年 2 月 24 日 17:00 PST であり, [Roman Telescope Proposal System (RTPS)](https://rtps-roman.ipac.caltech.edu) から提出する. 詳細と最新情報は [Cycle 2 Call for Proposals](https://roman-docs.ipac.caltech.edu/roman-proposals-home/cycle-2-call-for-proposals) および [NASA の公募案内](https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/roman-space-telescope-cycle-2-call-for-proposals/) (2026-11-20) を参照する.
+- [Cycle 1 Call for Proposals (RDox, Previous Cycles)](https://roman-docs.ipac.caltech.edu/roman-proposals-home/previous-cycles/cycle-1-call-for-proposals)
+- [Cycle 1 General Investigator Program Call for Proposals (PDF)](https://roman-docs.ipac.caltech.edu/files/339252648/339252649/1/1794958949856/Roman_Cycle1_Call.pdf)
 
 
 ## Important Dates
 
-Cycle 1 プロポーザルのスケジュールは以下の通り.
-
 - Call issued: 10 December 2025
 - Due: 17 March 2026 (17:00 PDT)
 - Review: May–June 2026
-- Results: Summer 2026
+- Results: 30 June 2026
+
+応募 374 件のうち [118 件が採択された](https://roman.ipac.caltech.edu/cycle1-approved-programs). [採択課題の内訳](https://roman.ipac.caltech.edu/page/cycle1-call-for-proposals) はデータ解析・理論・実験が 113 件, 新規の General Astrophysics Survey (GAS) が 5 件である. 新規 GAS には計 1,456 時間の観測時間が割り当てられた.
 
 
 ## Program Scope
 
-Cycle 1 のプロポーザルでカバーするトピックは以下の通り.
+Cycle 1 で新規観測を伴わない提案の対象となった研究は以下の通り.
 
 - Roman Wide Field Instrument (WFI) で観測されたデータの解析
 - 公開キャリブレーションデータやパラレル観測データ[^1]の解析
 - Roman/WFI の観測に直接関係のある理論研究や実験
-- Roman/WFI の観測結果を説明するために必要な既存のデータセットの解析
+- Roman/WFI の観測結果を解釈するために必要な公開データの解析
 
 Roman/WFI のデータには優先期間はなく, すべてのデータはパイプラインによって処理された後に即座に公開される. データは MAST を通じて取得することができる.
 
@@ -69,7 +61,7 @@ Cycle 1 のプロポーザルで解析対象とすることができる観測プ
 
 採択されたプロポーザルごとに Roman Research Nexus (RRN) のチームアカウントが発行される. チームアカウントには RRN を利用するための **credit** が割り当てられる. 計算リソースを使用すると credit が消費される.
 
-各アカウントにはまず **500 credit** が割り当てられる. 必要に応じて RRN 内で credit の追加申請をおこなうことができる. 現状では累計で **4000 credit** まで申請可能ということになっている (NASA の予算状況に応じて設定される予定).
+[Cycle 1 の公募要項](https://roman-docs.ipac.caltech.edu/roman-proposals-home/previous-cycles/cycle-1-call-for-proposals/cycle-1-funding-and-compute-support) では, NASA の予算状況に応じて初期配分を **500 credit**, 追加申請を含む上限を **4000 credit** とする予定であった.
 
 申請時にはプロポーザルで必要とされる credit の量を見積もって, 計算リソースのクラス (Resource Bin) を選択する必要がある. なお, _10000 credit を超えるような大規模なプロジェクトを RRN で実施することは難しいと考えられており, そういったプログラムでは外部の計算リソースを活用する (プロポーザルに明記する) ことが望ましい._
 
@@ -104,9 +96,9 @@ Cycle 1 のプロポーザルで解析対象とすることができる観測プ
 
 ## Proposal Preparation
 
-プロポーザルは 2 枚の PDF ファイルを提出する必要がある.
+[Cycle 1 のデータ解析提案](https://roman-docs.ipac.caltech.edu/roman-proposals-home/previous-cycles/cycle-1-call-for-proposals/cycle-1-proposal-preparation) では以下の 2 つの PDF ファイルを提出する必要があった.
 
-- Science Program:
+- Science Justification
     - Science Plan
         - 研究の動機, 関連研究, 科学的意義
     - Analysis Plan
@@ -121,7 +113,7 @@ Cycle 1 のプロポーザルで解析対象とすることができる観測プ
     - チームメンバの専門性と研究業績 (最大 2 ページ)
 
 
-レビューは dual anonymous で行われる. プロポーザルは著者がわからないように作成しなければならない. 個人名だけでなくチームメンバが特定されるような単語や表現を避ける必要がある.
+審査は Dual Anonymous Peer Review 方式で行われた. Science Justification では個人名やチームメンバを特定できる表現を避け, 氏名や所属は Team Expertise に記載する.
 
 レビューでは以下の点に注目して評価が行われる.
 
