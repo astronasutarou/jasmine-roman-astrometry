@@ -55,7 +55,9 @@ extra_javascript = [
 
 [project.theme]
 variant = "classic"
+# Use Japanese tokenization for search and English labels via the theme override.
 language = "ja"
+custom_dir = "overrides"
 logo = "assets/logo-dark.svg"
 favicon = "assets/favicon.svg"
 features = [
@@ -92,3 +94,4 @@ markdown_captions = {}
 
 [project.plugins.git-revision-date-localized]
 type = "date"
+locale = "en"
