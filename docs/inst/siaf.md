@@ -1,7 +1,7 @@
 ---
 title: SIAF for Roman
 description: Science Instrument Aperture File coordinate transformation tool for the Nancy Grace Roman Space Telescope
-tags: [SIAF, coordinate, transformation, Roman, WFI, pysiaf, astrometry]
+tags: [SIAF, pysiaf]
 ---
 
 # SIAF for Roman

@@ -1,7 +1,7 @@
 ---
 title: WFI データ品質 (DQ) フラグ
 description: Roman WFI データ製品の Data Quality 配列と解析時の扱い
-tags: [Roman, WFI, data quality, DQ, romancal, CRDS, calibration]
+tags: [DQ, CRDS, romancal]
 ---
 
 # WFI データ品質 (DQ) フラグ

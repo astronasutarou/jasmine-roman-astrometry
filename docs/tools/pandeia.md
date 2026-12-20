@@ -1,7 +1,7 @@
 ---
 title: Pandeia for Roman
 description: Exposure Time Calculator engine for the Nancy Grace Roman Space Telescope
-tags: [simulation, ETC, exposure time, Roman, WFI, Pandeia]
+tags: [Pandeia, ETC]
 ---
 
 # Pandeia for Roman

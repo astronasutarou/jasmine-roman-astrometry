@@ -1,7 +1,7 @@
 ---
 title: Cycle 1
 description: Roman Cycle 1 の公募要項, 採択結果, データ解析提案と計算資源の概要
-tags: [Roman, Proposal, Cycle 1]
+tags: [Cycle 1, RRN]
 ---
 
 # Cycle 1 Call for Proposals {#call-for-proposal-cycle-1}

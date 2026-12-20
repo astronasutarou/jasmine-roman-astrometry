@@ -1,7 +1,7 @@
 ---
 title: ASDF for Roman
 description: Advanced Scientific Data Format for the Nancy Grace Roman Space Telescope
-tags: [Roman, WFI, ASDF, datamodels, format]
+tags: [ASDF, roman_datamodels]
 ---
 
 # ASDF for Roman

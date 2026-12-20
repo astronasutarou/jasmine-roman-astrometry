@@ -1,7 +1,7 @@
 ---
 title: Roman CRDS と WFI 較正参照ファイル
 description: Roman WFI の CRDS context, 較正参照ファイル, 解析時の確認事項
-tags: [Roman, WFI, CRDS, calibration, reference file, spectroscopy, BAM, distortion, astrometry, romancal]
+tags: [CRDS, romancal, BAM]
 ---
 
 # Roman CRDS と WFI 較正参照ファイル

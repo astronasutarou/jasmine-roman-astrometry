@@ -1,7 +1,7 @@
 ---
 title: Overview of Roman Research Nexus
 description: Overview of the Roman Research Nexus (RRN), a cloud-based computing environment optimized for analyzing data from the Nancy Grace Roman Space Telescope.
-tags: [Roman Research Nexus, RRN]
+tags: [RRN]
 ---
 # Overview
 

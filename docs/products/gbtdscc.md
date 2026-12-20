@@ -1,7 +1,7 @@
 ---
 title: Roman GBTDS Commissioning Catalog
 description: Roman GBTDS 領域の試験観測で得られた 8 帯域の点源カタログと WFI 画像の取得方法, 測光・位置測定の精度と制限
-tags: [Roman, GBTDS, WFI, commissioning, catalog, photometry, astrometry, MAST]
+tags: [GBTDS, GBTDSCC, MAST]
 ---
 
 # Roman GBTDS Commissioning Catalog

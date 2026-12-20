@@ -1,7 +1,7 @@
 ---
 title: High-Latitude Wide-Area Survey
 description: Core Community Survey for wide-area high-latitude imaging and spectroscopy with Roman Space Telescope
-tags: [Roman, HLWAS, High Latitude, wide-area, survey, cosmology]
+tags: [HLWAS]
 ---
 
 # High-Latitude Wide-Area Survey (HLWAS)

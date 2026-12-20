@@ -1,7 +1,7 @@
 ---
 title: Cycle 2
 description: Roman Cycle 2 の提出期限, 応募資格, 解析対象データ, 提出書類と Roman Research Nexus の計算資源
-tags: [Roman, Proposal, Cycle 2, WFI, RRN]
+tags: [Cycle 2, RRN]
 ---
 
 # Cycle 2 Call for Proposals
