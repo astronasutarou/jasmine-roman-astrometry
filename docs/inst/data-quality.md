@@ -60,6 +60,8 @@ Level 3 (L3) mosaic は複数の L2 画像を結合するため, 既定では DQ
 
 Mosaic Pipeline を手動実行する場合は `propagate_dq=True` により, 入力 L2 の DQ 情報を出力 mosaic と同じ寸法の追加 DQ 配列へ伝播できる. 解析では, 使用した `romancal` バージョンとパラメータも記録する.
 
+STScI の既知の問題 (2026 年 12 月 22 日更新) によれば, 既定の inverse-variance map (IVM) 重み付けで作成した L3 mosaic では, 特に非常に明るい天体の中心付近で少数の重みが負になる場合がある. 負の重みが最も明るい画素を囲む環状領域に現れることが多い. STScI は, 誤差推定や検出の重み付けなど非負の逆分散重みを前提とする解析に重み配列を使用する前に, 重みが負の画素をマスクし, 影響領域の science data に明らかな欠陥がないか目視で確認するよう推奨している. 修正は将来の `romancal` および／または `stcal` release に反映される予定である.
+
 Level 4 (L4) catalog の品質フラグについては, RDox で詳細が今後追加される予定である.
 
 ## 解析でのビット判定
@@ -109,7 +111,7 @@ commissioning 中は姿勢安定度, 焦点, 較正状態などが変化して�
 
 - [Roman News Hub](https://roman-docs.stsci.edu/roman-news-hub) (STScI, 2026-12-08 更新)
 - [Roman Commissioning Datasets](https://roman-docs.stsci.edu/roman-news-hub/roman-commissioning-datasets) (STScI, Publication: 2026-12-08)
-- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-14 更新)
+- [Known Issues for WFI Exposure Level Data Products](https://roman-docs.stsci.edu/roman-news-hub/known-issues/known-issues-for-wfi-exposure-level-data-products) (STScI, 2026-12-22 更新)
 - [Roman data quality flag definitions](https://github.com/spacetelescope/roman_datamodels/blob/main/src/roman_datamodels/dqflags.py) (`roman_datamodels`, STScI)
 - [RAD 1.2.0 release](https://github.com/spacetelescope/rad/releases/tag/1.2.0) (STScI, 2026-10-15)
 - [roman_datamodels 1.2.0 release](https://github.com/spacetelescope/roman_datamodels/releases/tag/1.2.0) (STScI, 2026-10-15)
